@@ -56,6 +56,7 @@ then push. the next person or agent starts from that report
 
 - run: `npm start` (react-scripts start, README.md:7-10)
 - test: `CI=true npm test` (runs once and exits; plain `npm test` starts watch mode and blocks, README.md:15-18)
+- eject: `npm run eject` (one-way and irreversible, README.md:30-38; do not run without a human decision)
 - build: `npm run build`
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
