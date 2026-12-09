@@ -11,7 +11,7 @@ or the blocked report (see "blocked report" below) is written
    worktree only when this checkout holds uncommitted work you did not make, placed next to this checkout as
    `../lambda-trigger-example-wt-<branch>`
 3. make the smallest change that passes the check
-4. run the formatter and the checks (commands below). a failed hook or check means fix and run again
+4. run the checks (commands below). a failed hook or check means fix and run again
 5. commit, one commit per unit of work, conventional prefix (`feat`, `fix`, `docs`, `chore`, `test`, `refactor`),
    body says why
 6. push and open the pull request in the same session: `git push -u origin <branch>`, then `gh pr create`. the
@@ -54,7 +54,8 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- test: `npm test`
+- run: `npm start` (react-scripts start, README.md:7-10)
+- test: `CI=true npm test` (runs once and exits; plain `npm test` starts watch mode and blocks, README.md:15-18)
 - build: `npm run build`
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
